@@ -1,0 +1,24 @@
+# Configuração para Terraform Cloud (opcional)
+# Renomeie este arquivo para terraform-cloud.tf se quiser usar
+
+terraform {
+  cloud {
+    organization = "sua-organizacao"
+    workspaces {
+      name = "rocketseat-docker-challenge"
+    }
+  }
+}
+
+# Variáveis para Terraform Cloud
+variable "tf_cloud_organization" {
+  description = "Nome da organização no Terraform Cloud"
+  type        = string
+  default     = "sua-organizacao"
+}
+
+variable "tf_cloud_workspace" {
+  description = "Nome do workspace no Terraform Cloud"
+  type        = string
+  default     = "rocketseat-docker-challenge"
+}
